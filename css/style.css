@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #eef2f7;
+}
+
+#pokemonList, #arena {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+#pokemonList div, #arena div {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+img {
+    width: 150px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #163ea8;
+}
+
+#result {
+    color: green;
+}
